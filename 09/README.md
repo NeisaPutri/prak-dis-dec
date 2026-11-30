@@ -8,7 +8,6 @@
 
 ---
 
-
 # Modul 9 - Arsitektur Microservices untuk Sistem Terdistribusi: GraphQL dan gRPC
 
 ## 0. Pengantar & Persiapan Lingkungan (*Environment*)
