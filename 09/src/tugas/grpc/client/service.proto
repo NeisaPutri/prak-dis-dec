@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+package inventaris;
+
+service ProdukService {
+  rpc GetProduk (ProdukRequest) returns (ProdukResponse);
+}
+
+message ProdukRequest {
+  int32 id = 1;
+}
+
+message ProdukResponse {
+  int32 id = 1;
+  string kode_produk = 2;
+  string nama_produk = 3;
+  int32 stok = 4;
+  float harga = 5;
+  bool tersedia = 6;
+}
